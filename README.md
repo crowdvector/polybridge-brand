@@ -9,7 +9,6 @@ Website: https://polybridge.ai/
 - [Reference](REFERENCE.md)
 - [Machine-readable index](brand.manifest.json)
 - [Repository map](AGENTS.md)
-- [Logo asset notes](assets/logo/README.md)
 - [SVG logo mark](assets/logo/svg/polybridge-mark.svg)
 - PNG logo exports: [256px](assets/logo/png/polybridge-mark-256.png), [512px](assets/logo/png/polybridge-mark-512.png), [1024px](assets/logo/png/polybridge-mark-1024.png)
 - [Design tokens](tokens/brand.tokens.json)
