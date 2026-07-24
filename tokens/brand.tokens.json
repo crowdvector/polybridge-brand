@@ -1,0 +1,166 @@
+{
+  "color": {
+    "core": {
+      "ink": {
+        "value": "#071423",
+        "description": "Primary blue-black foundation."
+      },
+      "cream": {
+        "value": "#FAF7EF",
+        "description": "Warm cream background."
+      },
+      "creamSoft": {
+        "value": "#F5F1E9",
+        "description": "Soft warm surface."
+      },
+      "creamDeep": {
+        "value": "#F1EDE4",
+        "description": "Deeper warm surface."
+      },
+      "white": {
+        "value": "#FFFFFF",
+        "description": "White surface and text."
+      }
+    },
+    "text": {
+      "body": {
+        "value": "#37494A",
+        "description": "Body text on light surfaces."
+      },
+      "muted": {
+        "value": "#4D605E",
+        "description": "Muted supporting text."
+      },
+      "quiet": {
+        "value": "#2A3F3D",
+        "description": "Quiet dark labels and controls."
+      },
+      "subtle": {
+        "value": "#93A09E",
+        "description": "Subtle markers and low-priority details."
+      }
+    },
+    "accent": {
+      "terracotta": {
+        "value": "#A9705F",
+        "description": "Editorial terracotta accent."
+      },
+      "dustyPink": {
+        "value": "#D5A89A",
+        "description": "Dusty pink accent for dark surfaces."
+      },
+      "warmIvory": {
+        "value": "#F8EFE0",
+        "description": "Warm ivory text and accent."
+      },
+      "rose": {
+        "value": "#C08A75",
+        "description": "Soft rose marker and data accent."
+      }
+    },
+    "support": {
+      "dustyBlue": {
+        "value": "#5E88AC",
+        "description": "Dusty blue for figures and data accents."
+      },
+      "signalBlue": {
+        "value": "#9AC1E4",
+        "description": "Blue used in quantitative treatments."
+      },
+      "signalBlueTint": {
+        "value": "#C3DAEE",
+        "description": "Light blue quantitative tint."
+      },
+      "sage": {
+        "value": "#7A8556",
+        "description": "Sage supporting accent."
+      },
+      "mint": {
+        "value": "#B1D3C0",
+        "description": "Mint diagram and chart fill."
+      },
+      "paleYellow": {
+        "value": "#F2C57C",
+        "description": "Pale yellow change indicator."
+      }
+    },
+    "logo": {
+      "blue": {
+        "value": "#00A8FF",
+        "description": "Blue artwork colour in the PolyBridge mark."
+      },
+      "amber": {
+        "value": "#F59E0B",
+        "description": "Amber artwork colour in the PolyBridge mark."
+      }
+    }
+  },
+  "font": {
+    "family": {
+      "sans": {
+        "value": "Manrope, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif",
+        "description": "Primary sans-serif stack."
+      },
+      "displaySerif": {
+        "value": "Georgia, \"Times New Roman\", \"Liberation Serif\", serif",
+        "description": "Editorial display serif stack."
+      },
+      "mono": {
+        "value": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace",
+        "description": "Technical monospace stack."
+      }
+    },
+    "weight": {
+      "regular": {
+        "value": 400,
+        "description": "Regular text weight."
+      },
+      "medium": {
+        "value": 500,
+        "description": "Medium text weight."
+      },
+      "semibold": {
+        "value": 600,
+        "description": "Semibold text weight."
+      },
+      "bold": {
+        "value": 700,
+        "description": "Bold text weight."
+      }
+    },
+    "usage": {
+      "editorialDisplayWeight": {
+        "value": 400,
+        "description": "Regular editorial display weight."
+      },
+      "editorialDisplayLineHeight": {
+        "value": 1.1,
+        "description": "Editorial display line height."
+      },
+      "editorialDisplayLetterSpacing": {
+        "value": "-0.022em",
+        "description": "Editorial display letter spacing."
+      }
+    }
+  },
+  "spacing": {
+    "compact": {
+      "value": "8px",
+      "description": "Compact spacing."
+    },
+    "standard": {
+      "value": "16px",
+      "description": "Standard spacing."
+    }
+  },
+  "radius": {
+    "control": {
+      "value": "6px",
+      "description": "Control radius."
+    },
+    "card": {
+      "value": "8px",
+      "description": "Grouped surface radius."
+    }
+  }
+}

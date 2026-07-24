@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Signal waveform pattern - Bloomberg coral blue - centered around Gaussian peak -->
+  <!-- 10% buffer (6 units) on all sides, fills 90% of viewBox -->
+  <g stroke="#00A8FF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Mean/baseline level - centered around x=32, fills 90% width -->
+    <line x1="6" y1="42" x2="58" y2="42" opacity="0.6"/>
+    
+    <!-- Signal waveform: baseline -> up -> down -> return to mean - centered at x=32, much larger -->
+    <path 
+      d="M 6 42 
+         L 18 42 
+         L 22 12 
+         L 26 58 
+         L 30 42 
+         L 50 42" 
+      opacity="0.9"
+    />
+    
+    <!-- Arrow pointing right - expanded continuation -->
+    <path 
+      d="M 50 42 
+         L 58 42 
+         M 56 40 
+         L 58 42 
+         L 56 44" 
+      opacity="0.9"
+    />
+  </g>
+  
+  <!-- Mathematically accurate Gaussian distribution curve - 10% buffer, fills 90% of viewBox -->
+  <!-- Smooth, rounded symmetric bell curve - peak at center (x=32, y=6), base at y=58, spans x=6 to x=58 -->
+  <path 
+    d="M 6 58 
+       C 6 58, 8 57, 10 55
+       C 12 52, 14 48, 16 43
+       C 18 38, 20 32, 22 26
+       C 24 20, 26 15, 28 11
+       C 30 8, 31 7, 32 6
+       C 33 7, 34 8, 35 11
+       C 36 15, 38 20, 40 26
+       C 42 32, 44 38, 46 43
+       C 48 48, 50 52, 52 55
+       C 54 57, 56 58, 58 58" 
+    stroke="#f59e0b" 
+    stroke-width="5" 
+    fill="url(#gaussianGradient)" 
+    opacity="0.7"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  
+  <!-- Gradient for Gaussian fill -->
+  <defs>
+    <linearGradient id="gaussianGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#f59e0b" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+</svg>
+

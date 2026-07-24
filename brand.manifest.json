@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "name": "PolyBridge",
+  "version": "1.0.0",
+  "website": "https://polybridge.ai/",
+  "reference": "REFERENCE.md",
+  "assets": {
+    "logo": {
+      "svg": "assets/logo/svg/polybridge-mark.svg",
+      "png": [
+        {
+          "path": "assets/logo/png/polybridge-mark-256.png",
+          "width": 256,
+          "height": 256
+        },
+        {
+          "path": "assets/logo/png/polybridge-mark-512.png",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "path": "assets/logo/png/polybridge-mark-1024.png",
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "sha256": "c6f3c98cbfad6b29c5aa97be2ac423fc7f0811f26b6ff1102b493ec91942570b"
+    }
+  },
+  "tokens": {
+    "json": "tokens/brand.tokens.json",
+    "css": "tokens/brand.css"
+  },
+  "license": {
+    "overview": "LICENSE.md",
+    "text": "LICENSES/MIT.txt",
+    "trademarks": "TRADEMARKS.md"
+  }
+}

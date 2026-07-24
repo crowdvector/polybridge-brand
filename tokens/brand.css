@@ -1,0 +1,38 @@
+/* Source: tokens/brand.tokens.json. */
+:root {
+  --pb-color-core-ink: #071423;
+  --pb-color-core-cream: #FAF7EF;
+  --pb-color-core-cream-soft: #F5F1E9;
+  --pb-color-core-cream-deep: #F1EDE4;
+  --pb-color-core-white: #FFFFFF;
+  --pb-color-text-body: #37494A;
+  --pb-color-text-muted: #4D605E;
+  --pb-color-text-quiet: #2A3F3D;
+  --pb-color-text-subtle: #93A09E;
+  --pb-color-accent-terracotta: #A9705F;
+  --pb-color-accent-dusty-pink: #D5A89A;
+  --pb-color-accent-warm-ivory: #F8EFE0;
+  --pb-color-accent-rose: #C08A75;
+  --pb-color-support-dusty-blue: #5E88AC;
+  --pb-color-support-signal-blue: #9AC1E4;
+  --pb-color-support-signal-blue-tint: #C3DAEE;
+  --pb-color-support-sage: #7A8556;
+  --pb-color-support-mint: #B1D3C0;
+  --pb-color-support-pale-yellow: #F2C57C;
+  --pb-color-logo-blue: #00A8FF;
+  --pb-color-logo-amber: #F59E0B;
+  --pb-font-family-sans: Manrope, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --pb-font-family-display-serif: Georgia, "Times New Roman", "Liberation Serif", serif;
+  --pb-font-family-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --pb-font-weight-regular: 400;
+  --pb-font-weight-medium: 500;
+  --pb-font-weight-semibold: 600;
+  --pb-font-weight-bold: 700;
+  --pb-font-usage-editorial-display-weight: 400;
+  --pb-font-usage-editorial-display-line-height: 1.1;
+  --pb-font-usage-editorial-display-letter-spacing: -0.022em;
+  --pb-spacing-compact: 8px;
+  --pb-spacing-standard: 16px;
+  --pb-radius-control: 6px;
+  --pb-radius-card: 8px;
+}

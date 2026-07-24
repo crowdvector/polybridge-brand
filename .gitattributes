@@ -1,0 +1,2 @@
+# Preserve the official source SVG byte-for-byte.
+assets/logo/svg/polybridge-mark.svg -whitespace
